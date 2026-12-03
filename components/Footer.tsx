@@ -73,6 +73,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/top-spa-in-dhaka-city/" className="hover:text-[#C9A45C] transition-colors font-light tracking-wider">
+                  Top Spa Centers in Dhaka
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact/" className="hover:text-[#C9A45C] transition-colors font-light tracking-wider">
                   Contact & Directions
                 </Link>

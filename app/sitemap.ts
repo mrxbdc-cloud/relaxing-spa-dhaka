@@ -57,6 +57,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/deep-tissue-massage-dhaka/`, priority: 0.9, changeFrequency: "weekly" as const },
     { url: `${baseUrl}/hot-stone-massage-dhaka/`, priority: 0.9, changeFrequency: "weekly" as const },
     { url: `${baseUrl}/thai-foot-massage-dhaka/`, priority: 0.9, changeFrequency: "weekly" as const },
+    { url: `${baseUrl}/top-spa-in-dhaka-city/`, priority: 0.9, changeFrequency: "weekly" as const },
   ];
 
   return routes.map((route) => ({
